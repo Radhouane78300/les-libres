@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=Noto+Kufi+Arabic:wght@400;700;900&display=swap');
+
+body {
+  background: #0a0a0a;
+  color: white;
+  margin: 0;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.font-sans   { font-family: 'Plus Jakarta Sans', sans-serif; }
+.font-arabic { font-family: 'Noto Kufi Arabic', sans-serif; }
+
+.animate-slow-zoom { animation: slowZoom 30s infinite alternate; }
+@keyframes slowZoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.1); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.8; transform: scale(1);    filter: drop-shadow(0 0 10px rgba(220,38,38,0.4)); }
+  50%       { opacity: 1;   transform: scale(1.02); filter: drop-shadow(0 0 30px rgba(220,38,38,0.8)); }
+}
+.animate-glow-pulse { animation: glow-pulse 2.5s infinite ease-in-out; }
+
+.custom-scrollbar::-webkit-scrollbar       { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #dc2626; border-radius: 10px; }
